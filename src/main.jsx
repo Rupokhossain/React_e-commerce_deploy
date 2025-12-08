@@ -1,5 +1,4 @@
 import "./index.css";
-import React from "react";
 import ReactDOM from "react-dom/client";
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
@@ -10,7 +9,7 @@ import ShopNow from "./Pages/Shop/ShopNow";
 import Blog from "./Pages/Blog/Blog";
 import Contact from "./Pages/Contact/Contact";
 import BlogDetails from "./Pages/Blog/BlogComponents/BlogDetails";
-import SingleProductPage from "./Components/ShareComponents/SingleProductPage";
+import SingleProductPage from "../components/ShareComponents/SingleProductPage";
 
 const router = createBrowserRouter([
   {
